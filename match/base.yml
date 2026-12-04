@@ -56,3 +56,7 @@ matches:
   # ::mailvw, ::ㅡㅁㅑㅣㅍㅈ 키워드 추가 (회사 이메일 주소 / 한글 입력 대비)
   - triggers: ["::mailvw", "::ㅡㅁㅑㅣㅍㅈ"]
     replace: "dol2156@v-wonderland.com"
+
+  # ::dtxt, ::ㅇㅅㅌㅅ 키워드 추가 (더미 텍스트 / 한글 입력 대비)
+  - triggers: ["::dtxt", "::ㅇㅅㅌㅅ"]
+    replace: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
